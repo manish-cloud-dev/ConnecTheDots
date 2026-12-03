@@ -19,10 +19,12 @@ class GameViewModel : ViewModel() {
 
     fun selectPlayerIcon(player: PlayerId, icon: PlayerIcon) {
         _uiState.update { state ->
-            when (player) {
-                PlayerId.PLAYER_1 if icon != state.player2Icon -> state.copy(player1Icon = icon)
-                PlayerId.PLAYER_2 if icon != state.player1Icon -> state.copy(player2Icon = icon)
-                else -> state
+            if (player == PlayerId.PLAYER_1 && icon != state.player2Icon) {
+                state.copy(player1Icon = icon)
+            } else if (player == PlayerId.PLAYER_2 && icon != state.player1Icon) {
+                state.copy(player2Icon = icon)
+            } else {
+                state
             }
         }
     }
