@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Shaded completed square inside the safe zone (36 to 72) -->
+    <path
+        android:fillColor="#332563EB"
+        android:pathData="M36,36 L72,36 L72,72 L36,72 Z" />
+
+    <!-- Player 1 (Blue) Top & Left Edges -->
+    <path
+        android:strokeColor="#2563EB"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M36,36 L72,36 M36,36 L36,72" />
+
+    <!-- Player 2 (Coral) Right & Bottom Edges -->
+    <path
+        android:strokeColor="#EF4444"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M72,36 L72,72 M36,72 L72,72" />
+
+    <!-- Center Star Emblem inside the completed box -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M54,44 L56.8,50.2 L63.5,50.9 L58.4,55.4 L59.9,62 L54,58.5 L48.1,62 L49.6,55.4 L44.5,50.9 L51.2,50.2 Z" />
+
+    <!-- Four Corner Dots -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M36,30 A6,6 0 1,1 35.99,30 Z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M72,30 A6,6 0 1,1 71.99,30 Z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M36,66 A6,6 0 1,1 35.99,66 Z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M72,66 A6,6 0 1,1 71.99,66 Z" />
+</vector>
